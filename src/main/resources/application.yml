@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: topk-consumer
+video:
+  views:
+    kafka-bootstrap-servers: localhost:9092
+    kafka-group-id: video-views-aggregator-group
+    topic: video-views-topic
+    aggregated-topic: video-views-aggregated-topic
+    parallelism: 10
+    job-enabled: true
+    jdbc-url: jdbc:postgresql://localhost:5432/video_views
+    jdbc-user: postgres
+    jdbc-password: postgres
+    jdbc-driver: org.postgresql.Driver
+logging:
+  level:
+    root: info
+    com.hack.topk: info

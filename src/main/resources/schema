@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS video_view_counts (
+  video_id INT NOT NULL,
+  view_count BIGINT NOT NULL,
+  epoch_sec BIGINT NOT NULL,
+  PRIMARY KEY (video_id, epoch_sec)
+);
